@@ -1,0 +1,26 @@
+# Unity generated files
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/Assets/AssetStoreTools/
+/Assets/StreamingAssets/
+/Logs/
+
+# Visual Studio / IDE files
+/[Mm]ono/
+/[Bb]uilds/
+*.unityproj
+*.suo
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# Unity Package Manager (UPM)
+/Packages/manifest.json.meta
+/Packages/lockfile
+
+# macOS
+.DS_Store
